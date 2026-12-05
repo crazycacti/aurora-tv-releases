@@ -44,6 +44,7 @@ Open the same address in Downloader or a browser on the TV, and allow that app t
 - Android TV or Google TV on Android 8.0 or later
 - Fire TV on Fire OS 7 or later
 - Fire TV models on Vega OS cannot install apps from outside the Appstore, so Aurora cannot run there.
+- Install this build or the Google Play build on a TV, not both.
 
 ## Privacy
 
