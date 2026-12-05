@@ -22,7 +22,7 @@
 
 1. Install Downloader from the Appstore.
 2. Open Settings > My Fire TV > Developer Options > Install unknown apps, and turn on Downloader. If Developer Options is missing, open Settings > My Fire TV > About and press the device name 7 times.
-3. In Downloader, enter this address:
+3. In Downloader, enter the code `7346941`, or this address:
 
    ```text
    https://github.com/crazycacti/aurora-tv-releases/releases/latest/download/aurora-tv.apk
@@ -30,7 +30,7 @@
 
 ### Android TV and Google TV
 
-Open the same address in Downloader or a browser on the TV, and allow that app to install unknown apps when Android asks.
+Enter the same code or address in Downloader, or open the address in a browser on the TV, and allow that app to install unknown apps when Android asks.
 
 ## What it does
 
